@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:51:23.517Z",
+  "generated_at": "2026-12-24T16:51:25.618Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -70,6 +70,108 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-19T14:37:53.514Z",
       "last_pushed_at": "2026-12-19T14:37:53.514Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-20T13:45:13.459Z",
+      "last_pushed_at": "2026-12-20T13:45:13.459Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-20T13:55:43.370Z",
+      "last_pushed_at": "2026-12-20T13:55:43.370Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-12-20T14:18:17.986Z",
+      "last_pushed_at": "2026-12-20T14:18:17.986Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-12-20T14:41:14.746Z",
+      "last_pushed_at": "2026-12-20T14:41:14.746Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-12-20T14:50:59.400Z",
+      "last_pushed_at": "2026-12-20T14:50:59.400Z",
+      "language": "python",
+      "lines": 13
+    },
+    "intuition:how-much-stretch": {
+      "kind": "intuition",
+      "id": "how-much-stretch",
+      "title": "How much does it stretch?",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/how-much-stretch",
+      "path": "intuition/how-much-stretch-how-much-does-it-stretch",
+      "first_solved_at": "2026-12-20T14:59:48.776Z",
+      "last_pushed_at": "2026-12-20T14:59:48.776Z",
+      "language": "python",
+      "lines": 9
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-12-20T15:10:56.890Z",
+      "last_pushed_at": "2026-12-20T15:10:56.890Z"
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-12-20T19:19:19.604Z",
+      "last_pushed_at": "2026-12-20T19:19:19.604Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
