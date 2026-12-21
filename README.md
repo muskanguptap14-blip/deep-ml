@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 4 problems · 0 labs · 5 math · 5 intuition
+**17** solved · 5 problems · 0 labs · 5 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-12-20 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-21 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-20 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-19 | [solution](problems/0121-vector-element-wise-sum) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-20 | [solution](problems/0009-matrix-times-matrix) |
@@ -34,8 +35,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-18 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-20 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-20 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
+| [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-21 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-20 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-20 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-21 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 
 ---
 

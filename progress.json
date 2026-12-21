@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:51:25.618Z",
+  "generated_at": "2026-12-24T16:51:28.034Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -172,6 +172,45 @@
       "last_pushed_at": "2026-12-20T19:19:19.604Z",
       "language": "python",
       "lines": 21
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-21T13:08:08.027Z",
+      "last_pushed_at": "2026-12-21T13:08:08.027Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-21T13:35:21.306Z",
+      "last_pushed_at": "2026-12-21T13:35:21.306Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-12-21T13:53:36.209Z",
+      "last_pushed_at": "2026-12-21T13:53:36.209Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
