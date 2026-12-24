@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:51:30.172Z",
+  "generated_at": "2026-12-24T16:51:32.324Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -23,7 +23,7 @@
       "url": "https://www.deep-ml.com/math-problems/9",
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-12-19T14:02:25.840Z",
-      "last_pushed_at": "2026-12-19T14:02:25.840Z"
+      "last_pushed_at": "2026-12-24T16:51:32.321Z"
     },
     "math:10": {
       "kind": "math",
@@ -34,7 +34,7 @@
       "url": "https://www.deep-ml.com/math-problems/10",
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-19T14:11:58.978Z",
-      "last_pushed_at": "2026-12-19T14:11:58.978Z"
+      "last_pushed_at": "2026-12-24T16:51:32.321Z"
     },
     "problem:121": {
       "kind": "problem",
@@ -58,7 +58,7 @@
       "url": "https://www.deep-ml.com/math-problems/7",
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-19T14:35:41.913Z",
-      "last_pushed_at": "2026-12-19T14:35:41.913Z"
+      "last_pushed_at": "2026-12-24T16:51:32.321Z"
     },
     "math:8": {
       "kind": "math",
@@ -69,7 +69,7 @@
       "url": "https://www.deep-ml.com/math-problems/8",
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-19T14:37:53.514Z",
-      "last_pushed_at": "2026-12-19T14:37:53.514Z"
+      "last_pushed_at": "2026-12-24T16:51:32.321Z"
     },
     "intuition:match-score": {
       "kind": "intuition",
@@ -158,7 +158,7 @@
       "url": "https://www.deep-ml.com/math-problems/12",
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-20T15:10:56.890Z",
-      "last_pushed_at": "2026-12-20T15:10:56.890Z"
+      "last_pushed_at": "2026-12-24T16:51:32.321Z"
     },
     "problem:8": {
       "kind": "problem",
