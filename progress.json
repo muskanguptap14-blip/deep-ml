@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:23:14.485Z",
+  "generated_at": "2026-12-26T13:45:39.450Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -307,6 +307,19 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-25T14:23:16.481Z",
       "last_pushed_at": "2026-12-25T14:23:16.481Z"
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-26T13:45:40.645Z",
+      "last_pushed_at": "2026-12-26T13:45:40.645Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
